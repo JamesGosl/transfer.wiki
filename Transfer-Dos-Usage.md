@@ -1,6 +1,6 @@
 
 ***
-# TransferDos 使用教程
+# 核心概念
 
 * 该项目是在GitHub 上开源的
 * 下载完后解压 **TransferDos** 有两个文件 `*.properties` 是配置文件 `*.jar` 是程序文件
@@ -8,7 +8,7 @@
 * `transfer_home` 是传输文件目录 (发送文件的目录 或者 接受文件的目录)
 
 ***
-# 测试一下 
+# 使用教程
 ## Server
 1. 配置`transfer_home` 改为发送文件的文件夹(记得将 \ 改为 \\ )
 1. 启动服务 `java -jar transfer-dos-1.0.0.jar server 文件名称`  (transfer-dos 文件夹下操作)
